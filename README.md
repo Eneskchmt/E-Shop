@@ -9,22 +9,16 @@
 
 ## Özellikler 
 
-<p>
-    - Modern ve temiz kullanıcı arayüzü
-
-    - Duyarlı (responsive) tasarım
-
-    - Ürün listeleme ve detay görüntüleme
-
-    - Sepet (Cart) yapısı
-
-    - Arama (Search) ikonu
-
-    - Basit ve anlaşılır navigasyon (Home, Products, About, Contact)
-
-    - Hero alanı üzerinden “Shop Now” çağrı-aksiyon butonu
-</p>
-
+<ul>
+    <li>Modern ve temiz kullanıcı arayüzü</li>
+    <li>Duyarlı (responsive) tasarım</li>
+    <li>Ürün listeleme ve detay görüntüleme</li>
+    <li>Sepet (Cart) yapısı</li>
+    <li>Arama (Search) ikonu</li>
+    <li>Basit ve anlaşılır navigasyon (Home, Products, About, Contact)</li>
+    <li>Hero alanı üzerinden “Shop Now” çağrı-aksiyon butonu</li>
+</ul>
+    
 ## Kullanılan Kütüphaneler ve Teknolojiler
 
 <ul>
